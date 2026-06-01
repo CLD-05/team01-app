@@ -55,13 +55,18 @@ main
 
 ---
 
-## 3. 레포지토리
+## 📎 레포지토리
 
-| 구분 | URL |
-| --- | --- |
-| App (소스코드) | https://github.com/CLD-05/team1-app |
-| Config (GitOps 매니페스트) | https://github.com/CLD-05/team1-config |
-| Infra (Terraform IaC) | https://github.com/CLD-05/team1-infra |
+> 본 저장소는 수강신청 시스템의 핵심 애플리케이션 소스코드를 관리합니다.
+> 개발자가 기능을 구현하여 develop 브랜치에 반영하면 GitHub Actions가 애플리케이션을 빌드하고
+> Docker 이미지를 생성하여 Amazon ECR에 저장합니다.
+> 이후 Config 저장소의 이미지 태그가 자동으로 갱신되고, ArgoCD를 통해 EKS 클러스터에 배포됩니다.
+
+| 구분 | 역할 | URL |
+| --- | --- | --- |
+| App (소스코드) | Spring Boot 기반 수강신청 서비스 개발, 비즈니스 로직 구현 및 CI 파이프라인 관리 | https://github.com/CLD-05/team1-app |
+| Config (GitOps 매니페스트) | Kubernetes 매니페스트, Kustomize Overlay, ArgoCD 기반 GitOps 배포 관리 | https://github.com/CLD-05/team1-config |
+| Infra (Terraform IaC) | AWS 인프라(EKS, VPC, RDS, ECR 등) 구축 및 운영 관리 | https://github.com/CLD-05/team1-infra |
 
 <br>
 
